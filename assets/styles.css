@@ -1,0 +1,266 @@
+/* ===================================
+   MAIN APP BACKGROUND
+=================================== */
+
+.stApp {
+
+    background-color: #0f172a;
+    color: white;
+}
+
+
+/* ===================================
+   SIDEBAR
+=================================== */
+
+section[data-testid="stSidebar"] {
+
+    background-color: #111827;
+    border-right: 1px solid #1e293b;
+}
+
+
+/* ===================================
+   SIDEBAR TEXT
+=================================== */
+
+section[data-testid="stSidebar"] * {
+
+    color: white !important;
+}
+
+
+/* ===================================
+   TITLE
+=================================== */
+
+h1, h2, h3 {
+
+    color: #f8fafc;
+}
+
+
+/* ===================================
+   METRIC CARDS
+=================================== */
+
+[data-testid="stMetric"] {
+
+    background-color: #1e293b;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    border: 1px solid #334155;
+
+    text-align: center;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+
+/* ===================================
+   BUTTONS
+=================================== */
+
+.stButton > button {
+
+    background-color: #2563eb;
+
+    color: white;
+
+    border-radius: 10px;
+
+    border: none;
+
+    padding: 10px 18px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+/* BUTTON HOVER */
+
+.stButton > button:hover {
+
+    background-color: #1d4ed8;
+
+    transform: scale(1.03);
+}
+
+
+/* ===================================
+   INPUT BOXES
+=================================== */
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div {
+
+    background-color: #1e293b !important;
+
+    color: white !important;
+
+    border-radius: 10px !important;
+
+    border: 1px solid #475569 !important;
+}
+
+
+/* ===================================
+   DATAFRAME
+=================================== */
+
+[data-testid="stDataFrame"] {
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    border: 1px solid #334155;
+}
+
+
+/* ===================================
+   CONTAINERS
+=================================== */
+
+[data-testid="stVerticalBlock"] > div {
+
+    border-radius: 12px;
+}
+
+
+/* ===================================
+   SUCCESS MESSAGE
+=================================== */
+
+.stSuccess {
+
+    background-color: #14532d !important;
+
+    color: white !important;
+
+    border-radius: 10px;
+}
+
+
+/* ===================================
+   ERROR MESSAGE
+=================================== */
+
+.stError {
+
+    background-color: #7f1d1d !important;
+
+    color: white !important;
+
+    border-radius: 10px;
+}
+
+
+/* ===================================
+   WARNING MESSAGE
+=================================== */
+
+.stWarning {
+
+    background-color: #78350f !important;
+
+    color: white !important;
+
+    border-radius: 10px;
+}
+
+
+/* ===================================
+   SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+
+    background: #0f172a;
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background: #475569;
+
+    border-radius: 10px;
+}
+
+
+/* ===================================
+   CUSTOM CARD EFFECT
+=================================== */
+
+.custom-card {
+
+    background-color: #1e293b;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    border: 1px solid #334155;
+
+    margin-bottom: 15px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+}
+
+
+/* ===================================
+   TABLE STYLING
+=================================== */
+
+table {
+
+    border-collapse: collapse !important;
+}
+
+
+thead tr th {
+
+    background-color: #1e293b !important;
+
+    color: white !important;
+}
+
+
+tbody tr {
+
+    background-color: #0f172a !important;
+
+    color: white !important;
+}
+
+
+/* ===================================
+   RADIO BUTTONS
+=================================== */
+
+.stRadio label {
+
+    color: white !important;
+}
+
+
+/* ===================================
+   SELECTBOX TEXT
+=================================== */
+
+.stSelectbox label {
+
+    color: white !important;
+}
